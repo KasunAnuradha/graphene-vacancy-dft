@@ -35,11 +35,16 @@ All calculations were performed using **Quantum ESPRESSO (v7.x)** within the fra
 
 ```text
 graphene-vacancy-dft/
-├── README.md               # Project documentation and comparative analysis
-├── pristine/               # Control calculations for pristine graphene
-│   ├── scf.in              # Self-Consistent Field input
-│   └── bands.in            # Band structure path input
-└── vacancy/                # Defect calculations for single-vacancy graphene
-    ├── scf.in              # Self-Consistent Field input
-    └── bands.in            # Band structure path input
+├── README.md               # Project documentation
+├── pristine/               # Pristine graphene study
+│   ├── convergence/        # ──> All convergence tests
+│   │   ├── ecut/           # Kinetic energy cutoff tests
+│   │   ├── kpoints/        # k-point grid mesh tests
+│   │   └── lattice/        # Lattice constant optimization
+│   ├── scf/                # Converged ground-state SCF
+│   ├── dos/                # Density of States calculation & plots
+│   └── bands/              # Band structure calculation & path
+└── vacancy/                # Monovacancy graphene study
+    ├── scf/                # Defect relaxation / SCF
+    └── bands/              # Defect band structure
 
