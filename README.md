@@ -14,7 +14,7 @@ While pristine graphene behaves as a zero-gap semiconductor characterized by lin
 ---
 
 ## 👤 Author & Academic Context
-* **Kasun Anuradha**  
+* **Kasun Anuradha Herath**  
 * **Program:** MSc in Physics, UNIMORE (Università degli Studi di Modena e Reggio Emilia)  
 * **Course:** LabQSM (Laboratory of Quantum Simulation of Materials) — Final Exam Project  
 * **Focus:** Computational Materials Science | DFT
