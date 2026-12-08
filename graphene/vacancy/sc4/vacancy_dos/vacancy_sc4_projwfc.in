@@ -1,0 +1,9 @@
+&PROJWFC
+    prefix  = 'vac'
+    outdir  = './SCRATCH/'
+    filpdos = 'vac'
+    Emin    = -25.0
+    Emax    = 0.0
+    DeltaE  = 0.01
+    degauss = 0.005
+/

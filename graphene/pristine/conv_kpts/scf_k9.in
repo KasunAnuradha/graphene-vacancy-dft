@@ -1,0 +1,29 @@
+&CONTROL
+   calculation = 'scf'
+   prefix      = 'graphene'
+   pseudo_dir  = './pseudo/'
+   outdir      = './SCRATCH/'
+   tstress     = .true
+/
+&SYSTEM
+   ibrav       = 4
+   celldm(1)   = 4.649
+   celldm(3)   = 8.0
+   nat         = 2
+   ntyp        = 1
+   ecutwfc     = 140
+   occupations = 'smearing'
+   smearing    = 'cold'
+   degauss     = 0.01
+/
+&ELECTRONS
+   conv_thr    = 1.0d-8
+/
+ATOMIC_SPECIES
+   C  12.011  C.pz-vbc.UPF
+ATOMIC_POSITIONS {crystal}
+   C 0.000000000 0.000000000 0.000000000
+   C 0.333333333 0.666666667 0.000000000
+K_POINTS {automatic}
+   9 9 1 0 0 0
+

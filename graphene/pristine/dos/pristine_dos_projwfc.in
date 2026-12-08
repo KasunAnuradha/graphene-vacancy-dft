@@ -1,0 +1,9 @@
+&PROJWFC
+    prefix  = 'graphene'
+    outdir  = './SCRATCH/'
+    filpdos = 'graphene'
+    Emin    = -25.0
+    Emax    = 5.0
+    DeltaE  = 0.01
+    degauss = 0.005
+/

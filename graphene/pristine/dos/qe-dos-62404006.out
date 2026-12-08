@@ -1,0 +1,22 @@
+Loading quantum-espresso/7.3.1--intel-oneapi-mpi--2021.10.0--intel--2021.10.0-mkl
+  Loading requirement: intel-oneapi-mpi/2021.10.0 intel-oneapi-tbb/2021.10.0
+    intel-oneapi-mkl/2023.2.0--intel-oneapi-mpi--2021.10.0-scalapack-openmp-qkfqalj libxc/5.2.3--intel--2021.10.0-hf2rg24
+Currently Loaded Modulefiles:
+ 1) profile/base(default)                                                                 
+ 2) profile/chem-phys                                                                     
+ 3) intel-oneapi-mpi/2021.10.0 <aL>                                                       
+ 4) intel-oneapi-tbb/2021.10.0 <aL>                                                       
+ 5) intel-oneapi-mkl/2023.2.0--intel-oneapi-mpi--2021.10.0-scalapack-openmp-qkfqalj <aL>  
+ 6) libxc/5.2.3--intel--2021.10.0-hf2rg24 <aL>                                            
+ 7) quantum-espresso/7.3.1--intel-oneapi-mpi--2021.10.0--intel--2021.10.0-mkl             
+
+Key:
+(symbolic-version)  <module-tag>  <aL>=auto-loaded  
+/leonardo/prod/spack/05/install/0.21/linux-rhel8-icelake/intel-2021.10.0/quantum-espresso-7.3.1-lno3npo2ehszxg5ylbjzbfvbrtveg42z/bin/pw.x
+/leonardo/prod/spack/05/install/0.21/linux-rhel8-icelake/intel-2021.10.0/quantum-espresso-7.3.1-lno3npo2ehszxg5ylbjzbfvbrtveg42z/bin/projwfc.x
+Finished! Fermi energy (eV) = -2.5048
+graphene.pdos_atm#1(C)_wfc#1(s)
+graphene.pdos_atm#1(C)_wfc#2(p)
+graphene.pdos_atm#2(C)_wfc#1(s)
+graphene.pdos_atm#2(C)_wfc#2(p)
+graphene.pdos_tot

@@ -1,0 +1,5 @@
+&BANDS
+    prefix  = 'graphene'
+    outdir  = './SCRATCH/'
+    filband = 'graphene.bands'
+/

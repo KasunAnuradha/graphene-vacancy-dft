@@ -1,0 +1,15 @@
+SCRATCH/
+*.save/
+*.wfc*
+*.mix*
+*.igk*
+*.hub*
+*.bfgs
+*.UPF
+*.upf
+pseudo/
+*.tar.gz
+*.zip
+__pycache__/
+*.pyc
+*~

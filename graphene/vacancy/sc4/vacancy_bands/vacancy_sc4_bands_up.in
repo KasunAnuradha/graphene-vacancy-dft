@@ -1,0 +1,6 @@
+&BANDS
+    prefix         = 'vac'
+    outdir         = './SCRATCH/'
+    filband        = 'vac.bands_up'
+    spin_component = 1
+/
